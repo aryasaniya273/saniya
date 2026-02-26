@@ -1,0 +1,367 @@
+*{
+    padding: 0px;
+    margin:0px;
+    box-sizing:border-box ;
+}
+.main{
+    width: 100%;
+    height: 1000px;
+    /* background-olor:lightcoral; */
+}
+nav{
+    width: 100%;
+    height: 100px;
+    background-color:palevioletred;
+    position: fixed;
+    top: 0px;
+    z-index: 3456;
+}
+.logo{
+    width: 15%;
+    height: 100%;
+    background-color:red;
+    float: left;
+}
+.logo img{
+    width: 100%;
+    height: 100%;
+}
+.menu{
+    width: 85%;
+    height: 100%;
+    /* background-color:tomato; */
+    float: left;
+    font-family:'Times New Roman', Times, serif;
+    
+}
+.menu ul{
+    margin-top: 35px;
+    float: right;
+}
+.menu ul li{
+    list-style: none;
+    display:inline ;
+    padding: 20px;
+}
+.menu ul a{
+     color:rgb(248, 248, 243);
+}
+.demo{
+    width: 100%;
+    height: 100px;
+}
+.holder{
+    width: 100%;
+    height: 50%;
+    /* background-image:url(../healthyfood.jpg) ; */
+    background-image:url(../IMAGES/dan-gold-4_jhDO54BYg-unsplash.jpg) ;
+    background-repeat:no-repeat;
+    background-size: cover;
+    position: relative;
+    background-position: center;
+    /* margin-top: 100px; */
+    
+}
+.holder h1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-size: 50px;
+    color:plum;
+   transform: translate(-50% ,-50%);
+   text-shadow:opx 0px 30px black;
+   font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+
+}
+.we{
+    padding-top: 30px ;
+    width:100%;
+    height: calc(100vh - 100px);
+    /* background-color: rgb(255, 0, 76); */
+    /* margin-top: 100px; */
+    
+}
+.we h1{
+    text-align: center;
+}
+.we_top{
+    width:100%;
+    height: 48%;
+    background-color: white;
+    display: flex;
+    justify-content:space-evenly;
+    padding: 10px;
+   
+}
+.we_top .top_left{
+    width: 45%;
+    height: 100%;
+    background-color:rgb(49, 7, 88);
+    float :left;
+    box-shadow: 10px 10px 15px;
+    border-radius: 20px;
+    
+} 
+
+.we_top .top_right{
+    width: 45%;
+    height: 100%;
+    background-color: lightcoral;
+    float: left;
+}
+
+
+.top_left img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+.top_right h1{
+    font-size: 25px;
+}
+.top_right p{
+    text-align: justify;
+    line-height: 30px;
+}
+.services{
+    width: 100%;
+    height: 100vh;
+    padding-top: 30px;
+    /* background-color:blueviolet; */
+    
+}
+.icon{
+    width:60px ;
+    height: 60px;
+    margin: auto;
+    
+}
+
+.Fst_block{
+    width: 100%;
+    height: 45vh;
+    /* background-color:blue; */
+    padding: 10px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.a_block{
+    width: 30%;
+    height: 100%;
+    background-color:white;
+    float :left;
+    box-shadow: 10px 10px 15px;
+    border-radius: 20px;
+
+}
+
+.Snd_block{
+    width:100%;
+    height: 100%;
+    /* background-color: blueviolet;    */
+}
+.Snd_block .a_block{
+    width: 33.33%;
+    height: 30%;
+    background-color:white;
+    float :left;
+    box-shadow: 10px 10px 15px;
+    border-radius: 20px;
+}
+.Snd_block .b_block{
+    width: 33.33%;
+    height: 30%;
+    background-color:wheat;
+    float :left;
+    box-shadow: 10px 10px 15px;
+    border-radius: 20px;
+}
+.Snd_block .c_block{
+     width: 33.33%;
+    height: 30%;
+    /* background-color:brown; */
+    float :left;
+    box-shadow: 10px 10px 15px;
+    border-radius: 20px;
+}
+.icon{
+    width:60px;
+    height: 60px;
+    margin: auto;
+    background-color:lightcoral;
+    border-radius:50%;
+}
+.Gallary{
+    width: 100%;
+    height: 100vh;
+    padding-top: 30px;
+}
+.bb{
+    width: 100%;
+    height: 45%;
+    padding: 10px;
+    display: flex;
+    /* background-color:lightcoral; */
+    justify-content: space-evenly;
+
+}
+.bb1{
+    width:22% ;
+    height: 100%;
+    box-shadow: 10px 10px 15px;
+    border-radius: 20px;
+    background-color:aliceblue;
+    justify-content:space-evenly ;
+    
+}
+.bb1 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+.Team{
+    width:100%;
+    height: 100vh;
+    /* background-color: lawngreen; */
+
+}
+.CC{
+     width: 100%;
+    height: 90%;
+    padding: 10px;
+    display: flex;
+    /* background-color:lightcoral; */
+    justify-content: space-evenly;
+
+}
+.cc1{
+    width:30% ;
+    height: 100%;
+    padding: 30px;
+    box-shadow: 10px 10px 15px;
+    border-radius: 20px;
+    background-color:aliceblue;
+}
+.cc1 h1{
+    font-size: 25px;
+}
+.cc1 h2{
+    font-size: 20px;
+}
+.social_main .dot{
+    font-size: 30px;
+}
+.icon_2{
+    width:100px;
+    height: 100px;
+    margin: auto;
+    background-color:yellow;
+    border-radius:50%;
+}
+.icon_2 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+.cc1 p{
+    padding: 10px;
+    line-height: 25px;
+}
+.social_main{
+    width: 100%;
+    height: 50px;
+    /* background-color: aquamarine; */
+    margin-top: 30px;
+     display: flex;
+    justify-content: space-evenly;
+}
+.social_main .social_icon{
+    width: 18%;
+    height: 100%;
+    /* background-color: gray; */
+   border-radius: 50%;
+   cursor: pointer;
+}
+
+.social_icon img{
+    width: 100%;
+    height: 100%;
+}
+.Blog{
+    width:100% ;
+    height: 100vh;
+    /* background-color: ; */
+}
+
+.DD{
+    
+     width: 100%;
+    height: 90%;
+    padding: 10px;
+    display: flex;
+    /* background-color:hotpink; */
+    justify-content: space-evenly;
+
+}
+.dd1{
+     width:40% ;
+    height: 100%;
+    padding: 30px;
+    box-shadow: 10px 10px 15px;
+    border-radius: 20px;
+    background-color: lightpink;
+}
+.dd1 img{
+    width:100% ;
+    height: 100%;
+   border-radius: 10%;
+}
+.Form{
+    width: 100%;
+    height: 100vh;
+    /* background-color: blue; */
+}
+.EE{
+    width: 100%;
+    height: 95vh;
+    padding: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    /* background-color:palevioletred */
+}
+.ee1{
+    width: 45%;
+    height: 90%;
+    padding: 30px;
+    background-color:burlywood;
+    box-shadow: 10px 10px 15px;
+    border-radius: 50px;
+}
+
+form table tr{
+
+}
+form table tr td{
+
+  /* background-color: red; */
+}
+form table tr td label{
+  margin: 80px;
+  line-height: 50px;
+  font-size: 20px;
+ 
+}
+form table tr td input{
+    width: 200px;
+    height: 30px;
+    background-color: lightgreen;
+
+    
+}
+button{
+    width: 100px;
+    height: 30px;
+    box-shadow:2px 2px;
+    background-color: lightgreen;
+}

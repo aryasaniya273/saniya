@@ -1,0 +1,220 @@
+*{
+    padding: 0px;
+    margin:0px;
+    box-sizing:border-box ;
+}
+.main{
+    width: 100%;
+    height: 1000px;
+    /* background-olor:lightcoral; */
+}
+nav{
+    width: 100%;
+    height: 100px;
+    background-color:palevioletred;
+    position: sticky;
+    top: 0px;
+    z-index: 3456;
+}
+.logo{
+    width: 15%;
+    height: 100%;
+    background-color:red;
+    float: left;
+}
+.logo img{
+    width: 100%;
+    height: 100%;
+}
+.menu{
+    width: 85%;
+    height: 100%;
+    /* background-color:tomato; */
+    float: left;
+    font-family:'Times New Roman', Times, serif;
+    
+}
+.menu ul{
+    margin-top: 35px;
+    float: right;
+}
+.menu ul li{
+    list-style: none;
+    display:inline ;
+    padding: 20px;
+}
+.menu ul a{
+     color:rgb(248, 248, 243);
+}
+.holder{
+    width: 100%;
+    height: 50%;
+    /* background-image:url(../healthyfood.jpg) ; */
+    background-image:url(../IMAGES/dan-gold-4_jhDO54BYg-unsplash.jpg) ;
+    background-repeat:no-repeat;
+    background-size: cover;
+    position: relative;
+    background-position: center;
+    /* margin-top: 100px; */
+}
+.holder h1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-size: 50px;
+    color: bisque;
+   transform: translate(-50% ,-50%);
+   text-shadow:opx 0px 30px black;
+   font-family: sans-serif;
+
+
+}
+.we{
+    width:100%;
+    height: calc(100vh - 100px);
+    /* background-color: rgb(255, 0, 76); */
+    /* margin-top: 100px; */
+}
+.we h1{
+    text-align: center;
+}
+.we_top{
+    width:100%;
+    height: 48%;
+    background-color: white;
+    display: flex;
+    justify-content:space-evenly;
+    padding: 10px;
+}
+.we_top .top_left{
+    width: 45%;
+    height: 100%;
+    background-color:rgb(49, 7, 88);
+    float :left;
+    box-shadow: 10px 10px 15px;
+    border-radius: 20px;
+} 
+
+.we_top .top_right{
+    width: 45%;
+    height: 100%;
+    background-color: lightcoral;
+    float: left;
+}
+
+
+.top_left img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+.top_right h1{
+    font-size: 25px;
+}
+.top_right p{
+    text-align: justify;
+    line-height: 30px;
+}
+.services{
+    width: 100%;
+    height: 100vh;
+    /* background-color:blueviolet; */
+}
+.icon{
+    width:60px ;
+    height: 60px;
+    margin: auto;
+
+
+}
+.Fst_block{
+    width: 100%;
+    height: 45vh;
+    /* background-color:blue; */
+    padding: 10px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.a_block{
+    width: 30%;
+    height: 100%;
+    background-color:white;
+    float :left;
+    box-shadow: 10px 10px 15px;
+    border-radius: 20px;
+}
+
+.Snd_block{
+    width:100%;
+    height: 100%;
+    /* background-color: blueviolet;    */
+}
+.Snd_block .a_block{
+    width: 33.33%;
+    height: 30%;
+    background-color:white;
+    float :left;
+    box-shadow: 10px 10px 15px;
+    border-radius: 20px;
+}
+.Snd_block .b_block{
+    width: 33.33%;
+    height: 30%;
+    background-color:wheat;
+    float :left;
+    box-shadow: 10px 10px 15px;
+    border-radius: 20px;
+}
+.Snd_block .c_block{
+     width: 33.33%;
+    height: 30%;
+    /* background-color:brown; */
+    float :left;
+    box-shadow: 10px 10px 15px;
+    border-radius: 20px;
+}
+.icon{
+    width:60px;
+    height: 60px;
+    margin: auto;
+    background-color:lightcoral;
+    border-radius:50%;
+}
+.Gallary{
+    width: 100%;
+    height: 100vh;
+    backgroundt:;
+}
+.bb{
+    width: 100%;
+    height: 45%;
+    padding: 10px;
+    display: flex;
+    /* background-color:lightcoral; */
+    justify-content: space-evenly;
+
+}
+.bb1{
+    width:22% ;
+    height: 100%;
+    box-shadow: 10px 10px 15px;
+    border-radius: 20px;
+    background-color:aliceblue;
+    
+}
+.bb1 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+
+
+
+
+
+
+
+
+   
+

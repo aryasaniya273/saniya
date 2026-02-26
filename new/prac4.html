@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .opacity{
+            width: 100%;
+            height: 50%;
+            
+        }
+        .opacity img{
+            opacity: 0.8;
+        }
+        img:hover{
+            opacity: 1.5;
+        }
+        .grad1 {
+            height: 200px;
+            width: 200px;
+            background-color:yellow; 
+            background-image: conic-gradient(pink, red, rgb(147, 206, 147), rgb(90, 90, 224), black ,orange);
+        }
+        .bb div{
+            width: 100px;
+            height: 100px;
+            background-color: aquamarine;
+            animation-name: example;
+            animation-duration: 5s;
+        }
+        @keyframes example{
+            from{   background-color: pink}
+            to{ background-color: blueviolet;}
+        }
+        .aa div{
+            width: 100px;
+            height: 100px;
+            background-color: burlywood;
+            animation-name: gogo;
+            animation-duration: 5s;
+        }
+        @keyframes gogo{
+           0% { background-color: blue;}
+           50%{ background-color: yellow;}
+           80%{ background-color: cadetblue;}
+           100%{ background-color: chocolate;}
+
+        }
+        .asd div{
+            width: 100px;
+            height: 100px;
+            background-color: chartreuse;
+            animation-name: c2;
+            animation-duration: 5s;
+        }
+        @keyframes c2{
+            0%{ background-color: blue; right:0px;bottom: 0px;}
+            50%{ background-color: yellow; right: 200px; bottom: 0px;}
+            80%{ background-color: violet;}
+            100%{ background-image: url(./food\ .....jpeg);}
+        }
+
+
+
+
+        
+    </style>
+</head>
+<body>  
+     <div class=" opacity">
+         <img src="./food .....jpeg" alt="">
+      </div>
+     
+      <div class="grad1"></div>
+      <div class="bb">
+      <h1>CSS Animation</h1>
+     <div></div>
+     <p><b>Note:</b> When an animation is finished, it goes back to its original style.</p>  
+    </div>
+    <div class="aa">
+      <h1>CSS Animation</h1>
+     <div></div>
+     <p><b>Note:</b> When an animation is finished, it goes back to its original style.</p>  
+    </div>
+    <div class="asd">
+      <h1>CSS Animation</h1>
+     <div></div>
+     <p><b>Note:</b> When an animation is finished, it goes back to its original style.</p>  
+    </div>
+</body>
+</html>

@@ -1,0 +1,116 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+nav{
+    width: 100%;
+    position: fixed;
+    top: 0px;
+    height: 80px;
+    background-color: green;
+}
+.logo{
+    width: 20%;
+    height: 100%;
+    background-color: gray;
+    float: left;
+}
+.logo img{
+    width: 100%;
+    height: 100%;
+}
+.menu{
+    width: 60%;
+    height: 100%;
+    background-color: blueviolet;
+    float: left;
+}
+.menu ul{
+    padding: 10px;
+    margin-top: 17px;
+}
+.menu ul li{
+    display: inline;
+    padding: 20px;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: white;  
+    font-size: 18px;  
+}
+.user{
+    width: 20%;
+    height: 100%;
+    background-color: pink;
+    float: left;
+}
+.dummy{
+    width: 100%;
+    height: 80px;
+    background-color: aqua;
+}
+.main{
+    width: 100%;
+    height: calc(100vh - 120px);
+    background-color: gray;
+    padding: 50px;
+}
+.main2{
+    width:100%;
+    height: calc(100vh - 120px);
+    background-color: red;
+    border-radius: 0px 0px 80px 80px;
+}
+.main h1{
+    text-align: center;
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+.main h3{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+}        
+.search{
+    width: 70%;
+    height: 70px;
+    
+    /* background-color: orange; */
+    margin: auto;
+}
+.search input{
+    width: 100%;
+    height: 100%;
+    border-radius: 50px;
+}
+.header{
+    width: 100%;
+    height: 170vh;
+    /* background-color: aqua; */
+    position: relative;
+}
+.header .left_div{
+    width: 30%;
+    height: 400px;
+    background-color: blue;
+    position: absolute;
+    left: 7%;
+    top: 30%;
+    border-radius: 40px;
+
+}
+.header .right_div{
+    width: 50%;
+    height: 400px;
+    background-color: brown;
+    position: absolute;
+    right: 7%;
+    top: 30%;
+    border-radius: 40px;
+}
+.browser{
+    width: 100%;
+    height: 100vh;
+    background-color: pink;
+}

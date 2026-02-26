@@ -1,0 +1,847 @@
+*{
+    padding:0px ;
+    margin:0px ;
+    box-sizing:border-box ;
+}
+nav{
+    width:100% ;
+    height:100px ;
+    background-color:darkcyan;
+    position: fixed;
+    top:0px ;
+    z-index: 123;
+}
+.np{
+    width: 100%;
+    height:100px;
+    /* background-color: black; */
+    position: fixed;
+    top: 0px;
+    z-index: 123;
+
+}
+.logo{
+    width:20%;
+    height: 100px;
+    background-color: rgb(11, 117, 162) ;
+    float: left;
+}
+.logo h1{
+    position:absolute;
+    left: 5%;
+    top: 20%;
+    font-size: 50px;
+
+}
+
+.menu{
+    width: 60%;
+    height: 100px;
+    background-color:rgb(11, 117, 162)   ;
+    float: left; 
+}
+.menu ul{
+    padding: 20px;
+    margin-top: 17px;
+}
+.menu ul li{    
+     display: inline;
+    padding: 20px;
+}
+.menu ul li a{
+    text-decoration: none;
+    color:white;  
+    font-size: 18px;  
+}
+.menu ul li:hover a{
+    
+    cursor: pointer;
+    /* background-color: red; */
+}
+
+.user{
+    width:20% ;
+    height:100px ;
+    float: left;
+    background-color:rgb(11, 117, 162) ;
+}
+.dummy{
+    width: 100%;
+    height: 100px;
+    background-color:aliceblue;
+}
+.main{
+    width:100% ;
+    height: calc(100vh-120px);
+    /* background-color: tomato; */
+    /* padding:px ; */
+}
+.main1{
+    width:100% ;
+    height:70vh ;
+    background-color:rgb(164, 221, 213);
+    border-radius: 0px 0px 80px 80px;   
+  
+}
+.div{
+    width:100%;
+    height: 170vh ;
+     /* background-image: linear-gradient( to bottom , left),rgb(235, 231, 223),rgb(79, 73, 69)  ; */
+    padding: 50px;
+}
+.div h1{
+    text-align: center;
+    font-size: 60px;
+    color: white;
+}
+.div h3{
+    text-align: center;
+    font-size: 25px;
+    padding-bottom: 20px;
+    color: rgb(5, 5, 98);
+}
+.search{
+    width: 70%;
+    height: 70px;
+    margin: auto;
+    left: 20%;
+}
+.search input{
+    width: 100%;
+    height: 100%;
+    border-radius: 80px;
+    padding: 2%;
+}
+.input{
+    position: relative;
+}
+.ssearch{
+    width: 10%;
+    height: 10%;
+    background-color:aliceblue;
+    border-radius: 25px;
+    padding: 5px;
+    text-align: center;
+    position:absolute;
+    right:20%;
+    top: 40%;
+    
+}
+.ssearch:hover{
+    background-color: rgb(124, 191, 191);
+    cursor: pointer;
+}
+
+.div{
+    width: 100%;
+    height: 80vh;
+     background-image: linear-gradient( to bottom  left,rgb(11, 117, 162),rgb(139, 123, 234))  ;
+    position: relative;
+}
+.div .web{
+    width: 30%;
+    height: 400px;
+    background-color:white;
+    left: 12%;
+    top: 70%;
+    border-radius: 40px;
+    position: absolute;
+}
+.div .web h2{
+    text-align: left;
+    padding: 30px;
+    font-size: 35px;
+}
+.div .web p{
+    text-align: left;
+    padding: 30px;
+    font-size: 20px;
+    margin-top: -10%;
+}
+.web img{
+    width: 99%;
+    height: 40%;
+
+}
+
+.div .finance{
+    width: 44%;
+    height: 400px;
+    background-color: white;
+    border-radius: 50px;
+    right: 7%;
+    top: 70%;
+    position: absolute;
+    background-image: url(images/businesswoman-using-tablet-analysis.jpg);
+}
+.finance .blur2{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: #80d0c790 ;
+    border-radius: 50px;
+}
+.finance h3{
+    text-align:left;
+    margin-top: 15%;
+    padding: 6%;
+    color: black;
+}
+    
+
+ .div .finance h2{
+    text-align: left;
+    padding: 30px;
+    font-size: 35px;
+    color: rgb(3, 31, 56);
+}
+.div .finance p{
+    text-align: left;
+    padding: 30px;
+    font-size: 20px;
+    margin-top: -7%;
+}
+.tol{
+    width: 50%;
+    height: 10%;
+    position: absolute;
+    /* background-color: chartreuse; */
+    top: 80%;
+    left: 20%;
+}
+.tol .Social_icon1{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    border-radius: 15px;
+    /* background-color: burlywood; */
+}
+.Social_icon1 img{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    border-radius: 50%;
+    left: 50%;
+}
+
+.Social_icon2{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    border-radius: 100%;
+    background-color: burlywood;
+    left: 30%;
+}
+.Social_icon2 img{
+    width: 50px;
+    height:50px ;
+    position: absolute;
+    border-radius: 50%;
+
+}
+
+.Social_icon3{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    border-radius: 100%;
+    background-color: burlywood;
+    left: 50%;
+}
+.Social_icon3 img{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    border-radius: 100%;
+}
+
+.dummy2{
+    width:100% ;
+    height:20vh;
+}
+.Browse{
+    width: 100%;
+    height: 110vh;
+    /* background-color: cadetblue; */
+}
+.menu2{
+    width: 100%;
+    height: 90px;
+    background-color:white;
+    
+}
+.menu2 ul{
+    padding: 15px;
+    margin-top:15px;
+}
+.menu2 ul li{
+    display: inline;
+    padding: 40px;
+    font-size: 20px;
+}
+.menu2 ul li:hover{
+    color:cornflowerblue ;
+    cursor: pointer;
+}
+.Browse .design{
+    width:27% ;
+    height:400px ;
+    /* background-color:red ;  */
+    position: absolute;
+    left: 3%;
+    border-radius: 10%;
+    box-shadow: 5px 5px 5px 2px;
+}
+.Browse img{
+    width: 90%;
+    height: 60%;
+}
+.Browse .graphic{
+    width:30% ;
+    height:400px ;
+    /* background-color:   ; */
+    position: absolute;
+    left:34% ;
+    border-radius: 10%;
+   box-shadow: 5px 5px 5px 2px;
+}
+.Browse .logodesign{
+    width: 30%;
+    height: 400px;
+    /* background-color: violet; */
+    position: absolute;
+    left: 68%;
+    border-radius: 10%;
+    box-shadow: 5px 5px 5px 2px;;
+}
+
+.Browse p{
+    padding: 5%;
+}
+.dummydiv{
+    width: 100%;
+    height: 50px;
+}
+.how{
+   width: 100%;
+   height: 140vh; 
+   background-image: url(images/colleagues-working-cozy-office-medium-shot.jpg);
+   background-position: center;
+}
+
+.how .blur{
+    width: 100%;
+    height: 100%;
+    background-color: #80d0c790;
+    position: relative;
+}
+.how .blur h1{
+    padding-left: 30%;
+    padding-top: 10px;
+    
+} 
+.how .blur p{
+    padding-left: 30%;
+    margin-bottom: 10%;
+    
+}
+.how .you{
+    width: 15%;
+    height: 5%;
+    background-color: lightblue;
+    position: absolute;
+    left: 55%;
+    top: 93%;
+    border-radius: 90px 90px 90px 90px;
+}
+.you h3{
+    position: absolute;
+    top: 30%;
+    left: 10%;
+}
+.blur .you:hover{
+    background: white;
+    cursor: pointer;
+}
+
+.long{
+    width:8% ;
+    height:85%;
+    /* background-color:red; */
+    bottom: 50%;
+    position: absolute;
+    top: 5%;
+    left: 10%;
+}
+.block{
+    width: 10px;
+    height: 90%;
+    background-color:  rgb(47, 0, 255);
+    position: absolute;
+    left: 45%;
+    top: 50%;
+    transform: translate(-50% , -50%);
+}
+.circle{
+    width: 90%;
+    height: 85px;
+    background-color: blue;
+    border-radius: 50%;
+    position: absolute;
+}
+.c1{
+    top: 2px;
+}
+.c2{
+    top: 34%;
+}
+.c3{
+    top: 72%;
+}
+
+ 
+.blank{
+    width: 100%;
+    height: 100px;
+    background-color: white;
+}
+.question{
+    width: 100%;
+    height: 100vh;
+    /* background-color:green; */
+}
+.asked{
+    /* background-color: aqua; */
+    height: 120px;   
+}
+.question .asked h1{
+    font-size: 50px;
+    padding-left: 5%;
+}
+.photo{
+    width: 50%;
+    height: 78.6%;
+    /* background-color: olive; */
+    float: left;
+}
+.photo img{
+    height: 100%;
+    width: 120%;
+}
+.what{
+    width:50% ;
+    height:78.6%;
+    /* background-color: blueviolet; */
+    float: left;
+    padding: 10%;
+}
+.get{
+    width: 100%;
+    height: 100vh;
+    /* background-color: blue; */
+}
+.get h1{
+    font-size: 90%;
+    /*  */
+}
+.get .map{
+    width: 45%;
+    height: 50vh;
+    background-color: blue;
+    float: left;
+}
+.get .head{
+    width: 27.5%;
+    height: 50vh;
+    /* background-color: aqua; */
+    background-color:cornsilk ;
+    float: left;
+}
+.get .dubai{
+     width: 27.5%;
+    height: 50vh;
+    /* background-color:green; */
+    background-color: cornsilk;
+    float: left;
+}
+.what h1{
+    padding: 3%;
+}
+.get h1{
+    font-size: 200%;
+    padding: 3%;
+}
+.get p{
+    font-size: 150%;
+    padding: 3%;
+}
+.topic{
+    width: 100%;
+    height: 50vh;
+    /* background-color: coral; */
+}
+
+.t1{
+    width:25%;
+    height: 50vh;
+    /* background-color: cornflowerblue; */
+    float: left;
+}
+.recource{
+    width:25%;
+    height: 50vh;
+    /* background-color:blueviolet; */
+    float: left;
+}
+.inforamation{
+    width: 25%;
+    height: 50vh;
+    /* background-color: burlywood; */
+    float: left;
+}
+.box{
+    width: 10%;
+    height: 15%;
+    background-color:rgb(240, 243, 244) ;
+    float: left;
+    border-radius: 15px;
+   padding: 10px;
+   text-align: center;
+}
+.box:hover{
+    background-color:rgb(11, 117, 162);
+    color: white;
+    cursor: pointer;
+}
+.englesh{
+    width: 25%;
+    height: 30vh;
+    /* background-color: yellow; */
+    float: left;
+}
+.topic h1{
+    padding: 10%;
+}
+.topic p{
+    padding: 10%;
+    font-size: 20px;
+    border-radius: 2%;
+}
+.t1 h1{
+    padding: 20%;
+}
+.contact{
+    width: 100%;
+    height: 70vh;
+    background-color: rgb(11, 117, 162) ;
+}
+.contact h2{
+    position: relative;
+    top: 30%;
+    left: 5%;
+    color: wheat;
+}
+.contact h1{
+    position: relative;
+    top:35% ;
+    left:5% ;
+    color: wheat;
+    font-size: 55px;
+}
+.we{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(193, 228, 228);
+    
+}
+.fome{
+    width: 50%;
+    height: 100%;
+    background-color: blue;
+    float: left;
+  
+}
+.map{
+    width: 50%;
+    height: 75%;
+    /* background-color: brown; */
+     float: left;
+  
+}
+
+.we h2{
+    position: absolute;
+    font-size: 30px;
+    bottom: -50%;
+}
+.we p{
+    position: absolute;
+    font-size: 20px;
+    bottom: -60%;
+}
+.form{
+    width: 70%;
+    height: 70px;
+    margin: auto;
+    left: 20%;
+}
+.form input{
+     width: 25%;
+    height: 10%;
+    border-radius: 80px;
+    padding: 2%;
+    position: absolute;
+    bottom: 1px;
+    left: 5%;
+}
+.fome h1{
+    font-size: 40px;
+    position: absolute;
+    left: 5%;
+    bottom: 20%;
+}
+.topics{
+    width: 100%;
+    height: 60vh;
+    background-color:  blue;
+    /* background-image: linear-gradient(to right blue,blue ,white); */
+
+}
+.dumy{
+    width: 100%;
+    height: 100px;
+    /* background-color:olivedrab; */
+}
+.topics h2{
+    position: absolute;
+    top: 30%;
+    left: 5%;
+    color: rgb(151, 215, 238);
+}
+.topics h1{
+    position: absolute;
+    top: 35%;
+    left: 5%;
+    color: aliceblue;
+    font-size: 55px;
+}
+.popular{
+    width: 100%;
+    height:215vh;
+    /* background-color: rgb(218, 43, 43); */
+}
+.popular h1{
+    position: absolute;
+    left: 40%;
+    font-size: 40px;
+}
+.popular .webb{
+    width: 60%;
+    height: 55vh;
+    background-color: white;
+    position: absolute;
+    bottom: -50%;
+    left: 20%;
+    border-radius: 20%;
+    box-shadow: 5px 5px 5px 3px;
+
+}
+
+.webb h2 {
+    position: absolute;
+    left: 40%;
+    font-size: 40px;
+    top: 10%;
+}
+.webb h3{
+    position: absolute;
+    left: 40%;
+    top: 30%;
+}
+.pbox{
+    width: 37%;
+    height: 70%;
+    /* background-color: yellow; */
+    position: absolute;
+    top: 9%;
+    left: 2%;
+}
+.pbox img{
+    position: absolute;
+    top: 9%;
+    left: 2%;
+     width: 100%;
+    height: 100%;
+}
+.lm{
+    width: 10%;
+    height: 5%;
+    background-color: aqua;
+    position: absolute;
+}
+.Advertising{
+    width: 60%;
+    height: 55vh;
+    background-color: rgb(250, 245, 245);
+    position: absolute;
+    bottom: -120%;
+    left: 20%;
+    border-radius: 20%;
+    box-shadow: 5px 5px 5px 3px;
+}
+.Advertising h2{
+    position: absolute;
+    left: 40%;
+    font-size: 40px;
+    top: 10%;
+}
+.Advertising h3{
+     position: absolute;
+    left: 40%;
+    top: 30%;
+}
+.prev{
+    width: 100%;
+    height: 10%;
+    /* background-color: yellow; */
+}
+.prev .prev1{
+    width: 35%;
+    height: 49%;
+    /* background-color: aqua; */
+    position: relative;
+    left: 35%;
+    top: 30%;
+}
+.prev .prev2{
+    width: 20%;
+    height: 100%;
+    background-color: rgb(180, 221, 221);
+    border-radius: 10px 10px 10px 10px;
+    float: left;
+    
+}
+.prev .first{
+    width: 10%;
+    height: 100%;
+    background-color: rgb(180, 221, 221);
+    border-radius: 15px 15px 15px 15px;
+    float: left;  
+}
+.first h2 :hover{
+    background-color: antiquewhite;
+}
+.prev .next{
+     width: 20%;
+    height: 100%;
+    background-color: rgb(180, 221, 221);
+    border-radius: 10px 10px 10px 10px;
+    float: left;
+}
+
+
+.Podcast{
+     width: 60%;
+    height: 55vh;
+    background-color: rgb(250, 245, 245);
+    position: absolute;
+    bottom: -190%;
+    left: 20%;
+    border-radius: 20%;
+    box-shadow: 5px 5px 5px 3px;
+}
+.Podcast h2{
+     position: absolute;
+    left: 40%;
+    font-size: 40px;
+    top: 10%;
+}
+.Podcast h3{
+      position: absolute;
+    left: 40%;
+    top: 30%;
+}
+.prev{
+    width: 100%;
+    height: 20vh;
+    /* background-color: violet; */
+}
+.Trending{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(118, 176, 179, 0.149);
+}
+.Trending h1{
+        position:relative;
+        top: 10%;
+        /* left: 5%; */
+        font-size: 40px;
+        margin-left: 150px;
+}
+.Trending p{
+    font-size: 25px;
+    position: relative;
+    top: 10%;
+    padding: 2%;
+}
+.nbox{
+    width: 20%;
+    height: 50px;
+    background-color: aqua;
+}
+
+.investment img{
+    width: 90%;
+    height: 63%;
+    position: absolute;
+    left: 5%;
+    top: 35%;
+}
+.investment{
+      width: 40%;
+      height: 60%;
+      background-color:white;
+      position: absolute;
+      top: 340%;
+      left: 8% ;
+      border-radius: 10%;
+      box-shadow:5px 5px 5px 3px ;
+}
+.finance2{
+    width: 40%;
+      height: 60%;
+      /* background-color: rgb(144, 144, 242); */
+      position: absolute;
+      top: 340%;
+      left: 53% ;
+      border-radius: 10%;
+      box-shadow:5px 5px 5px 3px ;
+      background-image: url(./images/businesswoman-using-tablet-analysis.jpg);
+}
+.finance2 h3{
+    position: relative;
+    top: 28%;
+    left: 3%;
+    font-size: 30px;
+}
+.finance2 .tol{
+    position: relative;
+    top: 15%;
+     border-radius: 30px;
+} 
+
+.pop2{
+    width: 100%;
+    height: 100vh;
+    /* background-color: blueviolet; */
+}
+.pop2 h1{
+    color: rgb(56, 56, 227);
+}
+.pop2 p{
+    color: rgb(129, 192, 240);
+}
+.t1 h1{
+   
+    color: black;
+}
